@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "597080047130",
+    "project_id": "ifilm-e2045",
+    "storage_bucket": "ifilm-e2045.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:597080047130:android:d7ba03bc8d05463fd59ba3",
+        "android_client_info": {
+          "package_name": "com.example.ifilm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrzhxWSSa9A9B5rhj2rBHjqnJff8bbBH8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
